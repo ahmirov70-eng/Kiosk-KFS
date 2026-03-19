@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Inter:wght@400;500;600;700&display=swap');
+
+@theme {
+  --color-kfc-red: #E4002B;
+  --color-kfc-green: #8DB601;
+  --color-kfc-dark: #202124;
+  --color-kfc-gray: #F4F4F4;
+
+  --radius-kiosk: 40px;
+
+  --font-oswald: "Oswald", sans-serif;
+  --font-inter: "Inter", sans-serif;
+}
+
+:root {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-content: center;
+  min-width: 1080px;
+  min-height: 1920px;
+  background-color: #E4002B;
+}
+
+.kiosk-scroll::-webkit-scrollbar {
+  width: 0px;
+}
+
+.active-category {
+  position: relative;
+}
+
+.active-category::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 24px;
+  background-color: #E4002B;
+  border-radius: 0 4px 4px 0;
+}
